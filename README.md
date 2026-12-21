@@ -18,7 +18,6 @@
 
 - 🎓 Computer Science & Engineering Student
 - 💻 Passionate about Web Development and Software Engineering
-- 🌱 Currently learning **Java, Spring Boot & Backend Development**
 - 🚀 Building projects to improve my development skills
 - 🧠 Interested in Data Structures, Algorithms and Problem Solving
 - 🎯 My goal is to become a Software Engineer
